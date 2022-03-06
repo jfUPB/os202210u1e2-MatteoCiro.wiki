@@ -1,3 +1,1 @@
-# Aquí vamos a dar explicación del patrón observador y un ejemplo de su uso.
-
-Elaborado por Mateo Agudelo Ciro
+Aquí vamos a dar explicación al patrón observador y un ejemplo de uso, utilizando el lenguaje de programación C
